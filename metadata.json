@@ -1,0 +1,6 @@
+{
+  "name": "AetherStack",
+  "description": "Offline planetary lucky imaging workbench that detects, tracks, scores, stacks, and exports uncompressed PNG photos from MP4 and MTS videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
